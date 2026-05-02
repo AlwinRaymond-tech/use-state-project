@@ -1,23 +1,21 @@
-import logo from './logo.svg';
-import './App.css';
+import React from "react";
+import Counter from "./components/counter";
+import RandomCount from "./components/randomcount";
+import "./App.css";
 
 function App() {
   return (
-    <div className="App">
-      <header className="App-header">
-        <img src={logo} className="App-logo" alt="logo" />
-        <p>
-          Edit <code>src/App.js</code> and save to reload.
-        </p>
-        <a
-          className="App-link"
-          href="https://reactjs.org"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          Learn React
-        </a>
-      </header>
+    <div className="app">
+      <video autoPlay loop muted className="bg-video">
+        <source src="/polygon-wave.mp4" type="video/mp4" />
+      </video>
+
+      <div className="content">
+        <h1>React useState Projects</h1>
+
+        <Counter />
+        <RandomCount />
+      </div>
     </div>
   );
 }

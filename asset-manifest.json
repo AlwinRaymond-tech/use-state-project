@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/use-state-project/static/css/main.409fb885.css",
+    "main.js": "/use-state-project/static/js/main.b3e3cbfe.js",
+    "index.html": "/use-state-project/index.html",
+    "main.409fb885.css.map": "/use-state-project/static/css/main.409fb885.css.map",
+    "main.b3e3cbfe.js.map": "/use-state-project/static/js/main.b3e3cbfe.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.409fb885.css",
+    "static/js/main.b3e3cbfe.js"
+  ]
+}
